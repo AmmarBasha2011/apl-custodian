@@ -1,20 +1,20 @@
 {
-  "name": "custodian",
-  "package": "custodian",
-  "version": "1.0.0",
-  "title": "مكتبة custodian — مكتبة custodian للغة APL للغة APL",
-  "description": "مكتبة custodian للغة APL. كلمات عربية للغة APL تلف حزمة custodian.",
-  "entry": "custodian_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "custodian"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "custodian"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-custodian"
+ "name": "custodian",
+ "package": "custodian",
+ "version": "1.0.0",
+ "title": "مكتبة custodian للغة APL",
+ "description": "مكتبة custodian للغة APL. كلمات عربية للغة APL تلف حزمة custodian.",
+ "entry": "custodian_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "custodian"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "custodian"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-custodian"
 }
